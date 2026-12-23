@@ -9,3 +9,22 @@ Se ainda não participaram da enquete, apresente uma mensagem convidando-as
 a responder.
 '''
 
+favorite_languages = {
+    'jen': 'python',
+    'sarah': 'c',
+    'edward': 'ruby',
+    'phil': 'python',
+}
+
+deve_participar = ['sarah', 'willian', 'mateus', 'pedro', 'jen']
+
+print("The follwing languages have been mentioned:")
+for language in set(favorite_languages.values()):
+    print(language.title())
+
+for nome in deve_participar:
+    if nome in favorite_languages.keys():
+        print("\nHi " + nome +
+            ", thanks for answer our discovery!\n")
+    else:
+        print("\nHi " + nome.title() + ", you don't still answer our discovery. Would you like to answer?")
