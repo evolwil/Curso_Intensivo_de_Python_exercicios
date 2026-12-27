@@ -1,6 +1,6 @@
 # Tratando a exceção FileNotFoundError
 
-filename = 'Cap.10/alice.txt'
+filename = 'Cap. 10/alice.txt'
 
 try:
     with open(filename) as f_obj:
