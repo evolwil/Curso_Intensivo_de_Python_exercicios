@@ -7,24 +7,7 @@ Crie uma instância chamada restaurant a partir de sua classe. Mostre os dois
 atributos individualmente e, em seguida, chame os dois métodos.
 '''
 
-class Restaurant():
-    """ Uma tentativa simples de modelar um restaurante """
-
-    def __init__(self, restaurant_name, cuisine_type):
-        self.name = restaurant_name
-        self.cuisine = cuisine_type
-
-    def describe_restaurant(self):
-        """ Simula um restaurante sendo descrito """
-        print("Restaurant's name is " + self.name.title() + ".")
-        print("Cuisine's type is " + self.cuisine)
-        
-    def open_restaurant(self):
-        """ Simula um restaurante aberto. """
-        print("The " + self.name.title() + " is open.")
-
-
-
+from import_restaurant import Restaurant
 restaurant = Restaurant('mineiro', 'brasileira')
 print(restaurant.name.title() + " - " + restaurant.cuisine.title())
 restaurant.describe_restaurant()
