@@ -1,0 +1,11 @@
+Em python podemos trabalhar de diversar maneiras. Uma delas é usando a função print() para imprimir algo na saída padrão.
+Em python podemos trabalhar com alguns tipos de variáveis em python são: int, float e string.
+Em python podemos trabalhar com algumas funções e métodos interessantes em python são: rstrip(), lstrip(), strip(), append(), insert(), pop(), remove(), len(), etc.
+Em python podemos trabalhar com listas. Sua sintaxe é: lista = ['item', 'item', 'item']
+Em python podemos trabalhar com a instrução if, elif e else. Alguns operados de python são: ==, !=, >, <, >=, <=.
+Em python podemos trabalhar com dicionário. Sua sintaxe é: dicionario = {'key1': 'valor1', 'key2': 'valor2', 'key3': 'valor3'}
+Em python podemos pedir entrada ao usuário a partir da função input().
+Em python podemos utilizar o laço while para executar uma condição enquanto ela for verdadeira.
+Em python podemos utilizar funções. Sua sintaxe é: def função(parametros):
+Em python podemos utilizar classes. Sua sintaxe é: class Classe():
+Em python podemos trabalhar como arquivos.
